@@ -1,4 +1,3 @@
-
 # React Weather Dashboard
 
 A weather application built with React and Vite. Search for a city, select the correct location, and view current weather conditions with a 5-day forecast.
@@ -30,8 +29,8 @@ A weather application built with React and Vite. Search for a city, select the c
 
 - Managing state with React Hooks.
 - Lifting state up and passing props.
-- Rendering lists using map() and keys.
-- Fetching API data using fetch() and async/await.
+- Rendering lists using `map()` and keys.
+- Fetching API data using `fetch()` and `async/await`.
 - Handling loading and error states.
 - Building and deploying a React application.
 
@@ -41,34 +40,3 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/VIVEK-BASNET/react-weather-dashboard.git
-```
-
-Move into the project folder:
-
-```bash
-cd react-weather-dashboard
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the development server:
-
-```bash
-npm run dev
-```
-
-## Build for Production
-
-```bash
-npm run build
-```
-
-## Weather Data
-
-Weather data is provided by [Open-Meteo](https://open-meteo.com/).
-
-No API key is required.
