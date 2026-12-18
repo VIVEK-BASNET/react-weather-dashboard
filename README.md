@@ -1,7 +1,7 @@
 
-# Weather Dashboard (React)
+# React Weather Dashboard
 
-A React + Vite weather application. Search for a city, select the correct location from the search results, and view current weather conditions with a 5-day forecast.
+A weather application built with React and Vite. Search for a city, select the correct location, and view current weather conditions with a 5-day forecast.
 
 **Live Demo:** https://vivek-basnet.github.io/react-weather-dashboard/
 
@@ -10,12 +10,11 @@ A React + Vite weather application. Search for a city, select the correct locati
 ## Features
 
 - Search for cities using the Open-Meteo Geocoding API.
-- Display multiple matching locations with city, region, and country.
-- Show current temperature and weather conditions.
-- Display feels-like temperature, humidity, wind speed, and precipitation.
-- Show a 5-day weather forecast.
-- Loading indicators while fetching weather data.
-- Error handling for invalid city searches.
+- Display multiple matching locations.
+- View current temperature and weather conditions.
+- View feels-like temperature, humidity, wind speed, and precipitation.
+- View a 5-day weather forecast.
+- Loading indicators and error handling.
 - Responsive user interface.
 
 ## Technologies Used
@@ -25,44 +24,42 @@ A React + Vite weather application. Search for a city, select the correct locati
 - Vite
 - HTML5
 - CSS3
-- Open-Meteo Geocoding API
-- Open-Meteo Weather Forecast API
+- Open-Meteo APIs
 
 ## What I Learned
 
-- Managing component state using React Hooks.
-- Lifting state up and sharing data between components.
-- Passing data through props.
-- Rendering lists using `map()` and unique keys.
-- Fetching API data using `fetch()` and `async/await`.
+- Managing state with React Hooks.
+- Lifting state up and passing props.
+- Rendering lists using map() and keys.
+- Fetching API data using fetch() and async/await.
 - Handling loading and error states.
 - Building and deploying a React application.
 
 ## Installation and Setup
 
-1. Clone the repository:
+Clone the repository:
 
-   ```bash
-   git clone https://github.com/VIVEK-BASNET/react-weather-dashboard.git
-   ```
+```bash
+git clone https://github.com/VIVEK-BASNET/react-weather-dashboard.git
+```
 
-2. Open the project folder:
+Move into the project folder:
 
-   ```bash
-   cd react-weather-dashboard
-   ```
+```bash
+cd react-weather-dashboard
+```
 
-3. Install dependencies:
+Install dependencies:
 
-   ```bash
-   npm install
-   ```
+```bash
+npm install
+```
 
-4. Start the development server:
+Start the development server:
 
-   ```bash
-   npm run dev
-   ```
+```bash
+npm run dev
+```
 
 ## Build for Production
 
@@ -72,6 +69,6 @@ npm run build
 
 ## Weather Data
 
-Weather information is provided by [Open-Meteo](https://open-meteo.com/).
+Weather data is provided by [Open-Meteo](https://open-meteo.com/).
 
 No API key is required.
