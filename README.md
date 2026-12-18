@@ -4,7 +4,6 @@ A React + Vite weather app. Search for a city, choose the right place from the r
 
 **Live demo:** (add your link here)
 
-![Weather Dashboard screenshot](wether-dashbord-react.jpg)
 
 ## Features
 - City search with a list of matches (name, region and country)
